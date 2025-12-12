@@ -1,0 +1,5 @@
+# ninja log v6
+1	641	1765535357982824030	CMakeFiles/grammar.dir/Users/davidsafarov/CLionProjects/grammar/src/Lexer.cpp.o	1a4574e107c0c17
+1	874	1765535357983005571	CMakeFiles/grammar.dir/Users/davidsafarov/CLionProjects/grammar/src/Syntaxer.cpp.o	8dd84b6f86564823
+1	876	1765535357982503864	CMakeFiles/grammar.dir/main.cpp.o	8de4a5713bf3b329
+877	923	1765535358858388972	grammar	529ecf154cf8a44c

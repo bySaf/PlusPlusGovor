@@ -1,0 +1,3 @@
+/Users/davidsafarov/CLionProjects/grammar/app/cmake-build-debug/CMakeFiles/grammar.dir
+/Users/davidsafarov/CLionProjects/grammar/app/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/davidsafarov/CLionProjects/grammar/app/cmake-build-debug/CMakeFiles/rebuild_cache.dir
